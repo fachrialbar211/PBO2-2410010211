@@ -1,0 +1,7 @@
+# Identitas: Fachri Albar | NPM: 2410010211
+/target/
+/config.properties
+*.class
+.idea/
+.nb-gradle/
+.DS_Store
